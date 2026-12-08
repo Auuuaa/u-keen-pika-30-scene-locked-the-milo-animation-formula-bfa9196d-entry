@@ -1,0 +1,9 @@
+# Scene-Locked: The Milo Animation Formula
+
+A scene-locked AI animation formula for Milo the Orange Cat and the Rain Lantern: character lock, prompt template, tool chain, sound lock, and scene-by-scene application. `main.ts` writes the formula to `/output/entry.txt`.
+
+Referral code: j8zsssgk
+
+[![make.fun](https://make.fun/badge/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d.svg?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d)](https://make.fun/badge/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d.svg?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d)
+[![rank](https://make.fun/badge/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d/Auuuaa/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d-entry/rank.svg?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d)](https://make.fun/badge/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d/Auuuaa/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d-entry/rank.svg?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d)
+[![reward](https://make.fun/badge/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d/Auuuaa/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d-entry/reward.svg?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d)](https://make.fun/badge/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d/Auuuaa/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d-entry/reward.svg?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d)
